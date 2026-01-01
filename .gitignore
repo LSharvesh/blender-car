@@ -1,0 +1,9 @@
+# Blender autosave & backup
+*.blend1
+*.blend2
+*.blend@
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
